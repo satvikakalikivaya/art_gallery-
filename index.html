@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎨 Art Gallery</h1>
+    <p>Explore the beauty of creativity</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Paintings</a>
+    <a href="#">Sculptures</a>
+    <a href="#">Photography</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="gallery">
+    <img src="https://source.unsplash.com/400x400/?painting,art" alt="Painting 1">
+    <img src="https://source.unsplash.com/400x400/?sculpture,art" alt="Sculpture 1">
+    <img src="https://source.unsplash.com/400x400/?art,abstract" alt="Abstract Art">
+    <img src="https://source.unsplash.com/400x400/?museum,art" alt="Museum Art">
+    <img src="https://source.unsplash.com/400x400/?nature,art" alt="Nature Art">
+    <img src="https://source.unsplash.com/400x400/?modern,art" alt="Modern Art">
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Art Gallery | Designed with ❤️</p>
+  </footer>
+
+</body>
+</html>
